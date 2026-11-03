@@ -1,0 +1,16 @@
+{
+  "name": "ものがたり時間",
+  "short_name": "ものがたり",
+  "description": "千年前の物語が、今日の冒険になる。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3a2618",
+  "theme_color": "#3a2618",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
