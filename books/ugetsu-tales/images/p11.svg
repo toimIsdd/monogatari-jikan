@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2030"/><stop offset="1" stop-color="#2e3a4a"/></linearGradient></defs><rect width="1000" height="1000" fill="url(#g1)"/><defs><radialGradient id="g2"><stop offset="0" stop-color="#e8ecf8" stop-opacity="0.55"/><stop offset="1" stop-color="#e8ecf8" stop-opacity="0"/></radialGradient></defs><circle cx="780" cy="200" r="147.20000000000002" fill="url(#g2)"/><circle cx="780" cy="200" r="46" fill="#f4f2e4" opacity="0.85"/><rect y="720" width="1000" height="280" fill="#2a2e28"/><ellipse cx="420" cy="860" rx="160" ry="40" fill="#5a5a58"/><g transform="translate(420 850) scale(1.4 1.4)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    
+    
+    <path d="M-14 -118 Q-18.5 -100 -7 -106" stroke="#6a6a6a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M-16 -112 Q-27.5 -79 -7 -98" stroke="#8a8a8a" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="-7" cy="-106" r="9" fill="#f3d5b5"/>
+    <path d="M14 -118 Q18.5 -100 7 -106" stroke="#6a6a6a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M16 -112 Q27.5 -79 7 -98" stroke="#8a8a8a" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="7" cy="-106" r="9" fill="#f3d5b5"/>
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#6a6a6a"/>
+    <path d="M-11 -130 L0 -102 L11 -130 Z" fill="#fbf4e4"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#8a8a8a"/>
+    <path d="M-52 -12 L52 -12" stroke="#8a8a8a" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="22" fill="#f3d5b5"/>
+       <path d="M-23 -150 Q-24 -176 0 -175 Q24 -176 23 -150 Q12 -166 0 -164 Q-12 -166 -23 -150Z" fill="#2a2230"/>
+       <circle cx="-8" cy="-148" r="2.4" fill="#2a2230"/><circle cx="8" cy="-148" r="2.4" fill="#2a2230"/>
+       <path d="M-5 -137 H5" stroke="#a5503c" stroke-width="2.2" stroke-linecap="round"/>
+  </g><path d="M380 610 Q420 580 460 610 L456 640 Q420 628 384 640Z" fill="#2a5aa8"/><g transform="translate(720 880) scale(-1.5 1.5)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    
+    
+    <path d="M-14 -118 Q-30 -85 -30 -76" stroke="#3a3a3a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M-16 -112 Q-39 -64 -30 -68" stroke="#a89070" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="-30" cy="-76" r="9" fill="#f3d5b5"/>
+    <path d="M14 -118 Q58 -115 86 -136" stroke="#3a3a3a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M16 -112 Q67 -94 86 -128" stroke="#a89070" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="86" cy="-136" r="9" fill="#f3d5b5"/>
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#3a3a3a"/>
+    <path d="M-11 -130 L0 -102 L11 -130 Z" fill="#fbf4e4"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#a89070"/>
+    <path d="M-52 -12 L52 -12" stroke="#a89070" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="22" fill="#f3d5b5"/>
+       <path d="M-23 -150 Q-24 -176 0 -175 Q24 -176 23 -150 Q12 -166 0 -164 Q-12 -166 -23 -150Z" fill="#2a2230"/>
+       <circle cx="-8" cy="-148" r="2.4" fill="#2a2230"/><circle cx="8" cy="-148" r="2.4" fill="#2a2230"/>
+       <path d="M-7 -139 Q0 -132 7 -139" stroke="#a5503c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g><g fill="#c8d0e0" opacity="0.2"><rect x="-60" y="692" width="170" height="37" rx="18"/><rect x="-25" y="718" width="153" height="37" rx="18"/><rect x="96" y="690" width="381" height="37" rx="18"/><rect x="172" y="716" width="343" height="37" rx="18"/><rect x="447" y="685" width="339" height="26" rx="13"/><rect x="514" y="704" width="305" height="26" rx="13"/><rect x="759" y="713" width="174" height="34" rx="17"/><rect x="794" y="737" width="157" height="34" rx="17"/><rect x="920" y="713" width="281" height="31" rx="15"/><rect x="976" y="735" width="253" height="31" rx="15"/></g></svg>
