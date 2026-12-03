@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eadc"/><stop offset="1" stop-color="#f4eedc"/></linearGradient></defs><rect width="1000" height="1000" fill="url(#g1)"/><path d="M-20 1020 L-20 560 Q140 300 200 260 Q640 340 700 300 Q1000 530 1020 560 L1020 1020 Z" transform="translate(0 -6)" fill="#000" opacity=".18"/><path d="M-20 1020 L-20 560 Q140 300 200 260 Q640 340 700 300 Q1000 530 1020 560 L1020 1020 Z" fill="#a8b890"/><rect y="640" width="1000" height="360" fill="#d8c8a0"/><g transform="translate(800 680)"><rect x="-140" y="-160" width="280" height="160" fill="#e8dcc0" stroke="#2a2420" stroke-width="3"/><path d="M-180 -160 L0 -250 L180 -160Z" fill="#7a3a2a"/><rect x="-30" y="-90" width="60" height="90" fill="#5a3a2a"/></g><g transform="translate(380 900) scale(1.2 1.2)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    <path d="M-22 -160 Q-40 -90 -28 -40 L28 -40 Q40 -90 22 -160 Z" fill="#2a2230"/>
+    
+    <path d="M-14 -118 Q-30 -85 -30 -76" stroke="#8a5a6a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M-16 -112 Q-39 -64 -30 -68" stroke="#e8d8c8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="-30" cy="-76" r="9" fill="#f3d5b5"/>
+    <path d="M14 -118 Q61 -99 92 -104" stroke="#8a5a6a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M16 -112 Q70 -78 92 -96" stroke="#e8d8c8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="92" cy="-104" r="9" fill="#f3d5b5"/>
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#8a5a6a"/>
+    <path d="M-11 -130 L0 -102 L11 -130 Z" fill="#fbf4e4"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#e8d8c8"/>
+    <path d="M-52 -12 L52 -12" stroke="#e8d8c8" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="22" fill="#f3d5b5"/>
+       <path d="M-23 -150 Q-24 -176 0 -175 Q24 -176 23 -150 Q12 -166 0 -164 Q-12 -166 -23 -150Z" fill="#2a2230"/>
+       <circle cx="-8" cy="-148" r="2.4" fill="#2a2230"/><circle cx="8" cy="-148" r="2.4" fill="#2a2230"/>
+       <path d="M-7 -139 Q0 -132 7 -139" stroke="#a5503c" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-180" r="10" fill="#2a2230"/><rect x="-16" y="-181" width="32" height="4" rx="2" fill="#e8d8c8"/>
+  </g><g transform="translate(520 910) scale(-0.9 0.9)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    
+    
+    <path d="M-14 -118 Q-36 -80 -42 -66" stroke="#e8a03a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M-16 -112 Q-45 -59 -42 -58" stroke="#f8e8c0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="-42" cy="-66" r="9" fill="#f3d5b5"/>
+    <path d="M14 -118 Q36 -80 42 -66" stroke="#e8a03a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M16 -112 Q45 -59 42 -58" stroke="#f8e8c0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="42" cy="-66" r="9" fill="#f3d5b5"/>
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#e8a03a"/>
+    <path d="M-11 -130 L0 -102 L11 -130 Z" fill="#fbf4e4"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#f8e8c0"/>
+    <path d="M-52 -12 L52 -12" stroke="#f8e8c0" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="22" fill="#f3d5b5"/>
+       <path d="M-23 -150 Q-24 -176 0 -175 Q24 -176 23 -150 Q12 -166 0 -164 Q-12 -166 -23 -150Z" fill="#2a2230"/>
+       <circle cx="-8" cy="-148" r="2.4" fill="#2a2230"/><circle cx="8" cy="-148" r="2.4" fill="#2a2230"/>
+       <path d="M-7 -139 Q0 -132 7 -139" stroke="#a5503c" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="-27" cy="-146" r="9" fill="#2a2230"/><circle cx="27" cy="-146" r="9" fill="#2a2230"/><rect x="-3" y="-182" width="6" height="10" fill="#2a2230"/>
+  </g><rect x="270" y="700" width="80" height="70" fill="#a88a5a" stroke="#2a2420" stroke-width="2"/><rect x="540" y="740" width="60" height="50" fill="#a88a5a" stroke="#2a2420" stroke-width="2"/></svg>

@@ -1,6 +1,6 @@
 // 一度読み込んだものを端末に保存し、電波のない場所でも読めるようにする仕組み。
 // 音声や絵を差し替えて公開するときは、CACHE の番号を1つ上げる。
-const CACHE = 'monogatari-v3';
+const CACHE = 'monogatari-v4';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {

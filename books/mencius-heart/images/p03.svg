@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8d8c0"/><stop offset="1" stop-color="#f0e8d0"/></linearGradient></defs><rect width="1000" height="1000" fill="url(#g1)"/><rect y="600" width="1000" height="400" fill="#c8a878"/><path d="M0 700 H1000" stroke="#a88a5a" stroke-width="4" stroke-dasharray="20 20"/><path d="M180 640 V560" stroke="#2a2420" stroke-width="4"/><text x="180" y="545" font-size="34" text-anchor="middle" fill="#2a2420" font-family="'Shippori Mincho', serif">五十歩</text><path d="M360 640 V560" stroke="#2a2420" stroke-width="4"/><text x="360" y="545" font-size="34" text-anchor="middle" fill="#2a2420" font-family="'Shippori Mincho', serif">百歩</text><g transform="translate(340 880) scale(-1 1)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    
+    
+    <path d="M-14 -118 Q-40 -103 -50 -112" stroke="#6a5a3a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M-16 -112 Q-49 -82 -50 -104" stroke="#d8c8a0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="-50" cy="-112" r="9" fill="#f3d5b5"/>
+    <path d="M14 -118 Q40 -103 50 -112" stroke="#6a5a3a" stroke-width="27" stroke-linecap="round" fill="none"/>
+    <path d="M16 -112 Q49 -82 50 -104" stroke="#d8c8a0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".75"/>
+    <circle cx="50" cy="-112" r="9" fill="#f3d5b5"/>
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#6a5a3a"/>
+    <path d="M-11 -130 L0 -102 L11 -130 Z" fill="#fbf4e4"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#d8c8a0"/>
+    <path d="M-52 -12 L52 -12" stroke="#d8c8a0" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="22" fill="#f3d5b5"/>
+       <path d="M-23 -150 Q-24 -176 0 -175 Q24 -176 23 -150 Q12 -166 0 -164 Q-12 -166 -23 -150Z" fill="#2a2230"/>
+       <circle cx="-8" cy="-148" r="2.4" fill="#2a2230"/><circle cx="8" cy="-148" r="2.4" fill="#2a2230"/>
+       <path d="M-7 -139 Q0 -132 7 -139" stroke="#a5503c" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g><g transform="translate(780 880) scale(1 1)">
+    <ellipse cx="0" cy="3" rx="62" ry="9" fill="#000" opacity=".22"/>
+    
+    
+    
+    <path d="M-13 -132 C-30 -92 -50 -30 -58 0 L58 0 C50 -30 30 -92 13 -132 Z" fill="#6a5a3a"/>
+    <path d="M-22 -160 Q-34 -90 -24 -30 L24 -30 Q34 -90 22 -160 Z" fill="#2a2230"/>
+    <rect x="-26" y="-86" width="52" height="11" rx="2" fill="#d8c8a0"/>
+    <path d="M-52 -12 L52 -12" stroke="#d8c8a0" stroke-width="5" opacity=".7"/>
+    <circle cx="0" cy="-150" r="23" fill="#2a2230"/>
+  </g><path d="M420 760 Q560 700 700 760" stroke="#2a2420" stroke-width="3" stroke-dasharray="8 8" fill="none"/></svg>
